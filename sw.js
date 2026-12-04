@@ -1,5 +1,5 @@
 /* STN SAG Calculator Pro - service worker. Bump VER on every release. */
-const VER = 'stn-sag-v1.1.2';
+const VER = 'stn-sag-v1.1.3';
 const CORE = [
   './',
   './index.html',
