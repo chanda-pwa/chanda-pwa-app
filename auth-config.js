@@ -1,10 +1,9 @@
-// STN SAG Calculator Pro - access configuration.
-// mode: 'license' = activation codes with an expiry date (recommended)  |  'login' = username/password from users.js
-// publicKey: from tools/license-admin.html (step 1). The DEMO key below must be replaced with your own key before real use.
-// revoked: Code IDs (shown in the generator table) that must stop working before their expiry date.
+// Key ID: 4FBD9784
 window.STN_AUTH = {
   mode: 'license',
-  publicKey: {"kty": "EC", "crv": "P-256", "x": "EUvrHT9sG866E8QlDScXUgZaNcmVvO7a4QsmAUaL2is", "y": "I2rX-SACFftQz1YEstte-AemmNaDQMNvTXuIP3_WSw0"},
-  revoked: [],
+  publicKey: {"kty":"EC","crv":"P-256","x":"FokAtWN0AxVcbgEWpxNPZ8dDlag3CSZ_b9P9zwIogWw","y":"n-qt5Vbp2a3rlmxeuL9NT8ooLumOFFt6PmuM3P4Np50"},
+  revoked: [],   // Code IDs to cancel early
   warnDays: 30
+};
+
 };
