@@ -6,4 +6,4 @@ window.STN_AUTH = {
   warnDays: 30
 };
 
-};
+
